@@ -1,0 +1,28 @@
+{
+  "articleList": [
+    {
+      "id": 1,
+      "image": "/blogs/blogs2.png",
+      "title": "titleb1",
+      "description": "descriptionb1"
+    },
+    {
+      "id": 2,
+      "image": "/blogs/blogs1.jpeg",
+      "title": "titleb2",
+      "description": "descriptionb2"
+    },
+    {
+      "id": 3,
+      "image": "/blogs/blogs3.jpeg",
+      "title": "titleb3",
+      "description": "descriptionb3"
+    },
+    {
+      "id": 4,
+      "image": "/blogs/blogs4.jpeg",
+      "title": "titleb4",
+      "description": "descriptionb4"
+    }
+  ]
+}

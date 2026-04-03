@@ -1,0 +1,321 @@
+{
+  "HomePage": {
+    "title": "Hello world!"
+  },
+  "hero": {
+    "title": "Advanced & Gentle Dental Care You Can Trust",
+    "description": "Experienced specialists providing safe, comfortable, and personalized dental treatments.",
+    "contactUs": "Contact Us",
+    "happy": "Happy",
+    "client": "Clients"
+  },
+  "firstSection": {
+    "title1": "Your Comfort and Safety",
+    "title2": "Come First",
+    "description": "We prioritize patient comfort, clear communication, and clinical excellence for a stress-free dental experience.",
+
+    "experienced": "Experienced",
+    "DentalSpecialists": "dental specialists",
+    "modern": "Modern",
+    "Equipment": "equipment",
+    "happy": "Happy",
+    "Patients": "Patients"
+  },
+
+  "services": {
+    "title": "Our Dental Services",
+    "description": "Comprehensive dental care tailored",
+    "description2": "for every stage of life.",
+    "viewAll": "View All",
+    "generalDentistry": "General Dentistry",
+    "cosmeticDentistry": "Cosmetic Dentistry",
+    "orthodontics": "Orthodontics",
+    "teethAlignmentSolutions": "Teeth alignment solutions to improve function and appearance for all age groups.",
+    "pediatricDentistry": "Pediatric Dentistry",
+    "rootCanalTreatment": "Root Canal Treatment",
+    "regularCheckUps": "Regular check-ups and cleanings to keep your teeth and gums healthy.",
+    "dentalImplants": "Dental Implants",
+    "generalDentistryDescription": "Regular check-ups and cleanings to keep your teeth and gums healthy.",
+    "cosmeticDentistryDescription": "Safe and effective treatments to enhance your smile.",
+    "pediatricDentistryDescription": "Gentle and friendly dental care tailored specifically for children",
+    "dentalImplantsDescription": "Permanent tooth replacement solutions that restore comfort and confidence."
+  },
+
+  "whyUs": {
+    "title": "Why us",
+    "description": "Why Patients Choose Us",
+    "thoughtfulDentalCare": "Thoughtful dental care designed to make every visit comfortable, informed, and stress-free.",
+    "experiencedSpecialists": "Experienced Specialists",
+    "caringDentalServices": "Caring dental services that ensure every visit is comfortable and stress-free.",
+    "patientComfortFirst": "Patient Comfort First",
+    "gentleProcedures": "Gentle procedures with a strong focus on pain management and care.",
+    "strictHygieneStandards": "Strict Hygiene Standards",
+    "internationalSterilization": "International sterilization and safety protocols followed consistently.",
+    "transparentCommunication": "Transparent Communication",
+    "clearExplanations": "Clear explanations and honest guidance before every treatment.",
+    "contactUs": "Contact Us"
+  },
+
+  "doctors": {
+    "title": "Doctors",
+    "description": "Meet Our Dental Experts",
+    "dr1": "Dr. Ahmed Al-Harthy (MBBS)",
+    "dr2": "Fatima Al-Balushi (MBBS)",
+    "dr3": "Dr. Ahmed Al-Harthy (MBBS)",
+    "dr4": "Dr. Mohammed (MBBS)",
+    "dr1Field": "General & Cosmetic Dentistry",
+    "dr2Field": "Orthodontics",
+    "dr3Field": "Oral & Maxillofacial Surgery",
+    "dr4Field": "Pediatric Dentistry"
+  },
+
+  "testimonials": {
+    "title": "Testimonials",
+    "description": "What Our Patients Say",
+    "review1": "From the first consultation, the team was professional and reassuring. The dentist explained everything clearly and made me feel comfortable throughout the treatment.",
+    "review2": "I was nervous before my visit, but the doctors and staff were very patient and supportive. The treatment was smooth and handled with great care.",
+    "review3": "The clinic is clean, well-organized, and the doctors are highly experienced. I’m satisfied with the care I received and would recommend them to others."
+  },
+
+  "contactUs": {
+    "title": "We are here to Help You",
+    "description": "Have a question or need a consultation? Get in touch with our team and we’ll guide you with the right dental care.",
+    "name": "Name",
+    "email": "Email",
+    "phoneNumber": "Phone Number",
+    "message": "Message",
+    "submit": "Submit",
+
+    "pname": "Jamal Akbar",
+    "pemail": "Jamal Akbar@gmail.com",
+    "pphoneNumber": "587 965 8454",
+    "pmessage": "Message"
+  },
+
+  "newsletter": {
+    "title": "Subscribe Our Newsletter",
+    "description": "Enter your email",
+    "subscribe": "Subscribe"
+  },
+
+  "servicePage": {
+    "ourServices": "Our Services",
+    "home": "Home",
+    "services": "Services",
+    "dentalCareForEverySmile": "Dental Care for Every Smile",
+
+    "comprehensiveDentalCareWithModern": "Comprehensive dental care with modern ",
+    "technologyAnd": "technology and ",
+    "aPatientFirstApproach": "a patient-first approach.",
+
+    "generalDentistry": "General Dentistry",
+    "generalDentistryDescription": "Routine dental care focused on prevention, diagnosis, and treatment of common oral health issues. Includes dental check-ups, cleanings, fillings, and oral hygiene guidance",
+    "generalDentistryList": [
+      "Dental check-ups",
+      "Scaling & polishing",
+      "Tooth fillings",
+      "Gum care"
+    ],
+    "orthodontics": "Orthodontics",
+    "orthodonticsDescription": "Correct misaligned teeth and bite issues using modern orthodontic solutions tailored for both children and adults.",
+    "orthodonticsList": [
+      "Metal & ceramic braces",
+      "Clear aligners",
+      "Bite correction"
+    ],
+    "cosmeticDentistry": "Cosmetic Dentistry",
+    "cosmeticDentistryDescription": "Enhance the appearance of your smile with safe and effective cosmetic dental treatments designed to improve tooth color, shape, and alignment.",
+    "cosmeticDentistryList": [
+      "Teeth whitening",
+      "Smile makeover",
+      "Veneers",
+      "Cosmetic fillings"
+    ],
+    "pediatricDentistry": "Pediatric Dentistry",
+    "pediatricDentistryDescription": "Gentle and friendly dental care specially designed for children, focusing on early prevention and healthy oral development.",
+    "pediatricDentistryList": [
+      "Child dental check-ups",
+      "Preventive treatments",
+      "Fluoride application",
+      "Oral hygiene education"
+    ],
+    "oralAndMaxillofacialSurgery": "Oral & Maxillofacial Surgery",
+    "oralAndMaxillofacialSurgeryDescription": "Advanced surgical dental procedures performed with precision, safety, and patient comfort as the top priority.",
+    "oralAndMaxillofacialSurgeryList": [
+      "Wisdom tooth removal",
+      "Surgical extractions",
+      "Dental trauma care"
+    ],
+    "rootCanalTreatment": "Root Canal Treatment",
+    "rootCanalTreatmentDescription": "Pain-free root canal procedures to save infected or damaged teeth and restore their natural function.",
+    "rootCanalTreatmentList": [
+      "Single & multi-root canals",
+      "Infection removal",
+      "Tooth restoration"
+    ]
+  },
+
+  "doctorPage": {
+    "ourDoctors": "Our Doctors",
+    "home": "Home",
+    "doctors": "Doctors",
+    "ourDentalSpecialists": "Our Dental Specialists",
+
+    "meetTheExperiencedDentistsBehind": "Meet our dedicated dental team, focused on delivering",
+    "safeAndComfortable": "safe and comfortable",
+    "careUsingModernTechniquesAnd": "care using modern techniques and",
+    "bestPractices": "best practices.",
+    "viewProfile": "View Profile",
+
+    "dr1Name": "Dr. Ahmed Al-Harthy",
+    "dr1Specialty": "General & Cosmetic Dentistry",
+
+    "dr2Name": "Dr. Amina Al-Harthy (MBBS)",
+    "dr3Specialty": "Oral & Maxillofacial Surgery",
+
+    "dr3Name": "Dr. Fatima Al-Balushi (MBBS)",
+    "dr2Specialty": "Orthodontics",
+
+    "dr4Name": "Dr. Mohammed (MBBS)",
+    "dr4Specialty": "Pediatric Dentistry",
+
+    "bigDesc": "I focus on preventive and cosmetic dental care, helping patients achieve healthy smiles through comfortable and personalized treatments.",
+    "lang": "Language",
+    "aeiou": " Arabic & English",
+    "exp": "Experience",
+    "expVal": "9+ Years",
+    "specialistIn": "Specialist in",
+    "specialistInVal": "braces, clear aligners, and bite correction for all ages",
+    "avilablehr": "Available Hours",
+    "SunToThu": "Sun to Thu",
+    "sat": "Sat",
+    "NotAvailableOnFriday": "Not available on Friday"
+  },
+
+  "aboutPage": {
+    "title1": "Caring for Smiles with Trust",
+    "title2": "and Expertise",
+    "description": "Meet our dedicated dental team, focused on delivering safe and comfortable care using modern techniques and best practices",
+    "aboutUs": "About Us",
+    "home": "Home",
+
+    "whoWeAre": "Who We Are",
+    "wwadis1": "Company name is a modern dental care center focused on",
+    "wwadis2": "delivering safe, reliable, and patient-centered treatments using advanced",
+    "wwadis3": "technology and experienced specialists.",
+    "missionVision": "Our Mission & Vision",
+    "contactUs": "Contact Us",
+    "vision": "Our Vision",
+    "visionTitle": "Building Trust Through Quality Dental Care",
+    "visionDescription": "Our vision is to become a trusted dental care provider recognized for clinical excellence, modern technology, and compassionate patient experiences. We aim to create a positive impact on oral health by delivering consistent, ethical, and high-quality dental services for individuals and families.",
+    "mission": "Our Mission",
+    "missionTitle": "Committed to Patient-Centered Dentistry",
+    "missionDescription": "Our mission is to provide comprehensive dental care that prioritizes patient comfort, safety, and long-term oral health. Through skilled professionals, advanced equipment, and transparent communication, we strive to ensure every patient receives personalized treatment in a calm and supportive environment.",
+
+    "ourValue": "Our Values",
+    "ourValueDesc1": "Principles That Shape",
+    "ourValueDesc2": "Our Care",
+    "patientFirst": "Patient First",
+    "clinicalExcellence": "Clinical Excellence",
+    "transparency": "Transparency",
+    "comfortCare": "Comfort & Care",
+    "ourValuecontactDis": "Our values define how we treat our patients, how we work as a team, and how we deliver dental care every day. They guide our commitment to quality, trust, and long-term patient relationships.",
+
+    "ourFacilities": "Our Facilities",
+    "ourFacilitiesDesc1": "Designed for Comfort, Safety,",
+    "ourFacilitiesDesc2": "and Modern Care",
+    "treatmentrooms": "Treatment rooms",
+    "receptionandwaitingarea": "Reception and waiting area",
+    "sterilizationarea": "Sterilization area",
+    "advanceddentalequipment": "Advanced dental equipment"
+  },
+
+  "blogPage": {
+    "title": "Dental Care Insights",
+    "desc1": "Explore expert-written articles designed to help you understand",
+    "desc2": "dental health better,",
+    "disc3": "prevent common oral issues, and make",
+    "disc4": "informed decisions about your smile.",
+    "topicList": [
+      "Oral Hygiene",
+      "Dental Care",
+      "Cosmetic Dentistry",
+      "Orthodontics",
+      "Children’s Dental Care",
+      "Orthodontics",
+      "Dental Treatments"
+    ],
+    "trending": "Trending",
+    "titleblog": "Understanding Tooth Anatomy: Inside and Out",
+    "descblog": "Discover how enamel, dentin, and pulp collaborate to safeguard your teeth and promote lasting oral health. Understanding their roles is crucial for maintaining a healthy smile over the years...",
+    "readMore": "Read More",
+
+    "realtimeupdates": "Real-Time Updates",
+    "viewall": "View All",
+    "articles": "Articles",
+
+    "titleb1": "How to Overcome Dental Anxiety: <br/>Gentle Solutions at Al Adam",
+    "descriptionb1": "Dental phobia is a widespread issue which deters large number of people from receiving the care they require. Fear of pain, previous experiences with dentistry, or previously unknown aspects of treatment can create a negative dental experience. At Al Adam Specialty Dental Center, We specialize in Advanced & Gentle Dental Care You Can Trust, Ensuring our patients feel relaxed and at ease during every visit.",
+    "titleb2": "Understanding the Cost of Dental Implants",
+    "descriptionb2": "The Dental Implant Cost Some of the best options for replacing missing teeth are dental implants, however many patients like to be aware of the cost ahead if treatment begins. Understanding what factors influence the cost of dental implants might bring confidence in your decision to select quality oral care for your smile.",
+    "titleb3": "Teeth Whitening Treatment: Benefits and Results",
+    "descriptionb3": "Confidence A white, bright smile may lift your self esteem rapidly. Whitening Teeth whitening is one of the most common cosmetic dental addictions as it is quick, safe and effective. If you are considering the best Teeth whitening treatment in Onam, knowing the benefits and what you can expect from it will allow you to make an informed decision.",
+    "titleb4": "Which Cosmetic Dentistry Treatments Give Natural-Looking Results?",
+    "descriptionb4": "A lot of people opt for cosmetic dentistry to help create a beautiful smile – and whatever the treatment, they always want a natural look. Your smile should look great, but not fake. Choosing correct treatment and best cosmetic dentistry clinic has a vital role for natural looking results.",
+    "titleb5": "Daily Oral Care Habits for a Healthy Smile",
+    "descriptionb5": "Simple daily routines that can help prevent cavities, gum disease, and long-term dental problems.",
+    "titleb6": "When Should You Visit a Dentist?",
+    "descriptionb6": "Early signs and symptoms that indicate it’s time to schedule a dental check-up.",
+    "titleb7": "Understanding Tooth Anatomy: <br/>Inside and Out",
+    "descriptionb7": "A guide to maintaining healthy teeth for children, from early habits to regular dental visits.",
+
+    "readTime": "Read Time",
+    "min": "min",
+    "published": "Published",
+    "march": "March 2026",
+    "whatIsToothAnatomy": "What Is Tooth Anatomy?",
+    "blogdis1": "A tooth is a complex structure composed of multiple layers, each serving a unique and vital function. While we typically only observe the outer enamel surface, there are several crucial structures that lie beneath it. These layers work together to protect the tooth from decay and damage, while also providing the necessary support for the chewing process. The inner layers, such as dentin and pulp, play significant roles in maintaining the health and functionality of the tooth, ensuring that we can effectively bite and grind our food.",
+    "mainParts": "Main Parts of a Tooth",
+    "enamel": "Enamel",
+    "enamilDis": "Enamel is the hard outer layer of the tooth. It protects against daily wear, bacteria, and temperature changes.",
+    "dentin": "Dentin",
+    "dentinDis": "Dentin lies beneath the enamel and is less hard but more sensitive. It supports the enamel and transmits sensations like heat and cold.",
+    "pulp": "Pulp",
+    "pulpdis": "The pulp is the soft inner tissue containing nerves and blood vessels. It keeps the tooth alive and responsive.",
+    "supportingStructures": "Supporting Structures",
+    "gums": "Gums (Gingiva)",
+    "gumsDis": "Gums protect the base of the teeth and help keep them securely in place.Gums protect the base of the teeth and help keep them securely in place.",
+    "root": "Root & Jawbone",
+    "rootDis": "The root anchors the tooth in the jawbone, providing stability and support for chewing.",
+    "anatomyMatters": "Why Tooth Anatomy Matters",
+    "anatomyMattersDis": "Understanding the structure of a tooth is crucial for grasping the significance of maintaining good dental hygiene, scheduling regular check-ups, and seeking early treatment when necessary. Each layer of a tooth plays a vital role in its overall health, and if damage occurs to one layer, it can have a cascading effect on the entire tooth if not addressed promptly. This interconnectedness highlights the importance of proactive dental care to prevent more serious issues down the line.",
+    "preventiveCareTips": "Preventive Care Tips",
+    "toothpaste": "Brush twice daily with fluoride toothpaste",
+    "floss": "Floss to remove plaque between teeth",
+    "sugaryFoods": "Avoid excessive sugary foods",
+    "dentistVisit": "Visit your dentist regularly for check-ups and cleanings",
+    "youMayAlsoLike": "You May Also Like"
+  },
+
+  "headerFooter": {
+    "menu": "Menu",
+    "subscribe": "Subscribe",
+    "subscribenewsletter": "Subscribe Our Newsletter",
+    "entere": "Enter your email",
+    "contactUs": "Booking",
+    "quickLinks": "Quick Links",
+    "home": "Home",
+    "services": "Services",
+    "aboutUs": "About Us",
+    "about": "About",
+    "doctors": "Doctors",
+    "blog": "Blog",
+    "blogs": "Blogs",
+    "faq": "FAQ",
+    "submit": "Submit",
+    "help": "Help",
+    "helpCenter": "Help center",
+    "support": "Support",
+    "copyright": "Copyright ©2026 Al Adam Dental Clinic, Inc. All Rights Reserved."
+  }
+}
